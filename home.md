@@ -1,4 +1,4 @@
-[simpl.info](simpl.info) is a website for simple code examples. It's not the place for documentation or cross-platform capability testing.
+[simpl.info](simpl.info) is a website for simple code examples. 
 
 Your contributions and comments are welcome!
 
